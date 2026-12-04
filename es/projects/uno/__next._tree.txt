@@ -1,6 +1,6 @@
-:HL["/_next/static/chunks/2bffmtjtpwq4o.css","style"]
+:HL["/_next/static/chunks/12gv2wm27nqu7.css","style"]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"slug","t":"d","k":"uno","s":[]},"h":131168,"c":"$Q4"}]]
 2:[["children",{"s":"projects","h":262240,"c":"$Q3"}]]
 1:[["children",{"s":{"n":"locale","t":"d","k":"es","s":[]},"h":393328,"c":"$Q2"}]]
-0:{"b":"2zdZRPDPwyL-P9cXfdLmP","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"2HkAGHzgGUMUsLhOEe6aI","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
