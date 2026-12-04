@@ -1,0 +1,44 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/3kd0gwfm-w7nu.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+9:"/_next/static/chunks/44-eyk84lxphg.js"
+a:I[55093,["$9"],"ThemeScript"]
+11:"/_next/static/chunks/319e4gzmq8jy8.js"
+12:"/_next/static/chunks/30dci9zf5i47i.js"
+13:I[22016,["$9","$11","$12"],""]
+14:I[59218,["$9","$11","$12"],"Controls"]
+15:I[85437,["$9","$11","$12"],"Image"]
+1e:"ViewportBoundary"
+1f:I[97367,["$2"],"$1e"]
+20:"MetadataBoundary"
+21:I[97367,["$2"],"$20"]
+22:"$Sreact.suspense"
+23:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/1gtzkqjhror6q.css","style"]
+6:X
+6:C
+7:X
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","a",null,{"className":"skip","href":"#main","children":"Skip to content"}],["$","header",null,{"className":"header case-header","children":[["$","$L13",null,{"href":"/en#project-votaciones","className":"brand","children":[["$","span",null,{"className":"seal","aria-hidden":"true","children":"SS"}],["$","span",null,{"children":"Sergio Sanga"}]]}],["$","$L14",null,{"locale":"en","themeLabel":"Change color theme","languageLabel":"Español","languagePath":"/projects/votaciones"}]]}],["$","main",null,{"id":"main","className":"wrap case-study","children":[["$","$L13",null,{"href":"/en#project-votaciones","className":"case-back","children":["← ","Back to projects"]}],["$","p",null,{"className":"eyebrow","children":"Technical case study"}],["$","h1",null,{"children":"Votaciones"}],["$","p",null,{"className":"case-intro","children":"A Django voting prototype that keeps track of candidates, parties, and voter registrations, with a separate ballot interface."}],["$","ul",null,{"className":"project-stack case-stack","children":[["$","li","Python",{"children":"Python"}],["$","li","Django",{"children":"Django"}],["$","li","HTML",{"children":"HTML"}]]}],["$","div",null,{"className":"case-links","children":[["$","a",null,{"className":"button secondary","href":"https://github.com/SergioSanga/Votaciones","children":["GitHub repository"," ↗"]}],"$undefined","$undefined"]}],["$","div",null,{"className":"case-grid","children":[["$","div",null,{"className":"case-facts","children":[["$","section",null,{"children":[["$","h2",null,{"children":"Problem"}],["$","p",null,{"children":"A voting prototype needs separate screens for election administration and ballot entry."}]]}],"$undefined",["$","section",null,{"children":[["$","h2",null,{"children":"Documented outcome"}],["$","p",null,{"children":"The Django routes provide separate interfaces for registering users, managing records, and entering a ballot in the prototype."}]]}],["$","figure",null,{"className":"case-image","children":[["$","a",null,{"href":"/projects/votaciones-actual.webp","children":["$","$L15",null,{"src":"/projects/votaciones-actual.webp","alt":"Votaciones — Votaciones sign-in screen","width":1100,"height":620,"sizes":"(max-width: 740px) 92vw, 50vw","unoptimized":true}]}],["$","figcaption",null,{"children":"Votaciones sign-in screen"}]]}]]}],["$","div",null,{"children":[["$","section",null,{"className":"case-panel","aria-labelledby":"engineering-walkthrough","children":[["$","h2",null,{"id":"engineering-walkthrough","children":"Architecture and decisions"}],"$L16",["$L17","$L18","$L19"]]}],"$undefined",false]}]]}]]}]],["$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$7"}}]]
+e:[["children",{"s":{"n":"slug","t":"d","k":"votaciones","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@f","v":"$6","s":"$7"},"c":"$Q10"}]]
+c:[["children",{"s":"projects","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@d","v":"$6","s":"$7"},"c":"$Qe"}]]
+8:[["children",{"s":{"n":"locale","t":"d","k":"en","s":[]},"h":393328,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1gtzkqjhror6q.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/44-eyk84lxphg.js","async":true}]],["$","html",null,{"lang":"en","data-theme":"light","data-scroll-behavior":"smooth","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","$La",null,{}]}],["$","body",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]]}]]}],"p":"$@b","v":null,"s":"$7"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Votaciones | Sergio Sanga"}],["$","meta","1",{"name":"description","content":"A Django voting prototype that keeps track of candidates, parties, and voter registrations, with a separate ballot interface."}],["$","meta","2",{"property":"og:title","content":"Sergio Sanga | Full-Stack Software Engineer"}],["$","meta","3",{"property":"og:description","content":"Sergio Sanga builds software with Java, Spring Boot, and Angular. See how he improved password reset email delivery and tested retries in Ticks."}],["$","meta","4",{"property":"og:type","content":"website"}],["$","meta","5",{"name":"twitter:card","content":"summary"}],["$","meta","6",{"name":"twitter:title","content":"Sergio Sanga | Full-Stack Software Engineer"}],["$","meta","7",{"name":"twitter:description","content":"Sergio Sanga builds software with Java, Spring Boot, and Angular. See how he improved password reset email delivery and tested retries in Ticks."}],["$","link","8",{"rel":"icon","href":"/icon.svg?icon.1wy437ycusmbi.svg","sizes":"any","type":"image/svg+xml"}],["$","$L23","9",{}]]}]}],null]}],null]}],"p":"$@24","v":null,"s":"$7"}},"u":"$@25","b":"eMQTeAB3hpswwpW57VeVQ"}
+26:I[97367,["$2"],"OutletBoundary"]
+16:["$","p",null,{"children":"Guided preview with illustrative examples."}]
+17:["$","details","Sample voter record",{"name":"project-steps","open":true,"children":[["$","summary",null,{"children":"Register voters"}],["$","p",null,{"className":"case-sample","children":"Sample voter record"}],["$","p",null,{"children":"Django routes handle voter registration and the separate administrative screens."}]]}]
+18:["$","details","Sample ballot",{"name":"project-steps","open":false,"children":[["$","summary",null,{"children":"Manage candidates"}],["$","p",null,{"className":"case-sample","children":"Sample ballot"}],["$","p",null,{"children":"Candidates and parties are managed separately from the ballot interface."}]]}]
+19:["$","details","Ballot · Prototype flow",{"name":"project-steps","open":false,"children":[["$","summary",null,{"children":"Cast a ballot"}],["$","p",null,{"className":"case-sample","children":"Ballot · Prototype flow"}],["$","p",null,{"children":"The voting interface records a choice in the prototype. This walkthrough does not collect votes."}]]}]
+1a:["$","script","script-0",{"src":"/_next/static/chunks/319e4gzmq8jy8.js","async":true}]
+1b:["$","script","script-1",{"src":"/_next/static/chunks/30dci9zf5i47i.js","async":true}]
+1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+7:300
+27:null
+25:true
+7:C
+f:"$undefined"
+d:"$undefined"
+b:"$undefined"
+5:"$undefined"
+24:"$undefined"
+1d:"$undefined"

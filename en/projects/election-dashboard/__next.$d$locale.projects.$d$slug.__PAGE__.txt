@@ -1,0 +1,45 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/3kd0gwfm-w7nu.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+9:"/_next/static/chunks/44-eyk84lxphg.js"
+a:I[55093,["$9"],"ThemeScript"]
+11:"/_next/static/chunks/319e4gzmq8jy8.js"
+12:"/_next/static/chunks/30dci9zf5i47i.js"
+13:I[22016,["$9","$11","$12"],""]
+14:I[59218,["$9","$11","$12"],"Controls"]
+15:I[85437,["$9","$11","$12"],"Image"]
+1f:"ViewportBoundary"
+20:I[97367,["$2"],"$1f"]
+21:"MetadataBoundary"
+22:I[97367,["$2"],"$21"]
+23:"$Sreact.suspense"
+24:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/1gtzkqjhror6q.css","style"]
+6:X
+6:C
+7:X
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","a",null,{"className":"skip","href":"#main","children":"Skip to content"}],["$","header",null,{"className":"header case-header","children":[["$","$L13",null,{"href":"/en#project-election-dashboard","className":"brand","children":[["$","span",null,{"className":"seal","aria-hidden":"true","children":"SS"}],["$","span",null,{"children":"Sergio Sanga"}]]}],["$","$L14",null,{"locale":"en","themeLabel":"Change color theme","languageLabel":"Español","languagePath":"/projects/election-dashboard"}]]}],["$","main",null,{"id":"main","className":"wrap case-study","children":[["$","$L13",null,{"href":"/en#project-election-dashboard","className":"case-back","children":["← ","Back to projects"]}],["$","p",null,{"className":"eyebrow","children":"Technical case study"}],["$","h1",null,{"children":"Inteligencia ALP"}],["$","p",null,{"className":"case-intro","children":"An interactive dashboard for exploring 2026 subnational election results by department, municipality, and round."}],["$","ul",null,{"className":"project-stack case-stack","children":[["$","li","Python",{"children":"Python"}],["$","li","Dash",{"children":"Dash"}],["$","li","Plotly",{"children":"Plotly"}],["$","li","Pandas",{"children":"Pandas"}]]}],["$","div",null,{"className":"case-links","children":[["$","a",null,{"className":"button secondary","href":"https://github.com/SergioSanga/InteligenciaALP","children":["GitHub repository"," ↗"]}],"$undefined","$undefined"]}],["$","div",null,{"className":"case-grid","children":[["$","div",null,{"className":"case-facts","children":[["$","section",null,{"children":[["$","h2",null,{"children":"Problem"}],["$","p",null,{"children":"Election records need a consistent way to compare results across geographic areas and rounds."}]]}],"$undefined",["$","section",null,{"children":[["$","h2",null,{"children":"Documented outcome"}],["$","p",null,{"children":"The dashboard organizes results into maps, rankings, and charts with geographic and round filters."}]]}],["$","figure",null,{"className":"case-image","children":[["$","a",null,{"href":"/projects/election-dashboard-actual.webp","children":["$","$L15",null,{"src":"/projects/election-dashboard-actual.webp","alt":"Inteligencia ALP — Inteligencia ALP dashboard","width":1100,"height":620,"sizes":"(max-width: 740px) 92vw, 50vw","unoptimized":true}]}],["$","figcaption",null,{"children":"Inteligencia ALP dashboard"}]]}]]}],["$","div",null,{"children":[["$","section",null,{"className":"case-panel","aria-labelledby":"engineering-walkthrough","children":["$L16","$L17",["$L18","$L19","$L1a"]]}],"$undefined",false]}]]}]]}]],["$L1b","$L1c"],"$L1d"]}],"p":"$@1e","v":null,"s":"$7"}}]]
+e:[["children",{"s":{"n":"slug","t":"d","k":"election-dashboard","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@f","v":"$6","s":"$7"},"c":"$Q10"}]]
+c:[["children",{"s":"projects","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@d","v":"$6","s":"$7"},"c":"$Qe"}]]
+8:[["children",{"s":{"n":"locale","t":"d","k":"en","s":[]},"h":393328,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1gtzkqjhror6q.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/44-eyk84lxphg.js","async":true}]],["$","html",null,{"lang":"en","data-theme":"light","data-scroll-behavior":"smooth","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","$La",null,{}]}],["$","body",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]]}]]}],"p":"$@b","v":null,"s":"$7"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L20",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L22",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$23",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Inteligencia ALP | Sergio Sanga"}],["$","meta","1",{"name":"description","content":"An interactive dashboard for exploring 2026 subnational election results by department, municipality, and round."}],["$","meta","2",{"property":"og:title","content":"Sergio Sanga | Full-Stack Software Engineer"}],["$","meta","3",{"property":"og:description","content":"Sergio Sanga builds software with Java, Spring Boot, and Angular. See how he improved password reset email delivery and tested retries in Ticks."}],["$","meta","4",{"property":"og:type","content":"website"}],["$","meta","5",{"name":"twitter:card","content":"summary"}],["$","meta","6",{"name":"twitter:title","content":"Sergio Sanga | Full-Stack Software Engineer"}],["$","meta","7",{"name":"twitter:description","content":"Sergio Sanga builds software with Java, Spring Boot, and Angular. See how he improved password reset email delivery and tested retries in Ticks."}],["$","link","8",{"rel":"icon","href":"/icon.svg?icon.1wy437ycusmbi.svg","sizes":"any","type":"image/svg+xml"}],["$","$L24","9",{}]]}]}],null]}],null]}],"p":"$@25","v":null,"s":"$7"}},"u":"$@26","b":"eMQTeAB3hpswwpW57VeVQ"}
+27:I[97367,["$2"],"OutletBoundary"]
+16:["$","h2",null,{"id":"engineering-walkthrough","children":"Architecture and decisions"}]
+17:["$","p",null,{"children":"Guided preview with illustrative examples."}]
+18:["$","details","2026 · Results dataset",{"name":"project-steps","open":true,"children":[["$","summary",null,{"children":"Election data"}],["$","p",null,{"className":"case-sample","children":"2026 · Results dataset"}],["$","p",null,{"children":"The dashboard organizes subnational election results for exploration."}]]}]
+19:["$","details","Filter · Department and round",{"name":"project-steps","open":false,"children":[["$","summary",null,{"children":"Geographic filters"}],["$","p",null,{"className":"case-sample","children":"Filter · Department and round"}],["$","p",null,{"children":"The selection narrows the dashboard to the corresponding records."}]]}]
+1a:["$","details","Result · Map, chart, and ranking",{"name":"project-steps","open":false,"children":[["$","summary",null,{"children":"Charts and rankings"}],["$","p",null,{"className":"case-sample","children":"Result · Map, chart, and ranking"}],["$","p",null,{"children":"Dash and Plotly present the selected data. This walkthrough does not publish vote totals."}]]}]
+1b:["$","script","script-0",{"src":"/_next/static/chunks/319e4gzmq8jy8.js","async":true}]
+1c:["$","script","script-1",{"src":"/_next/static/chunks/30dci9zf5i47i.js","async":true}]
+1d:["$","$L27",null,{"children":["$","$23",null,{"name":"Next.MetadataOutlet","children":"$@28"}]}]
+7:300
+28:null
+26:true
+7:C
+f:"$undefined"
+d:"$undefined"
+b:"$undefined"
+5:"$undefined"
+25:"$undefined"
+1e:"$undefined"
