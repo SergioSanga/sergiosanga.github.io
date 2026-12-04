@@ -1,6 +1,6 @@
-:HL["/_next/static/chunks/2ei5g_48n4yq6.css","style"]
+:HL["/_next/static/chunks/2_-6z6ttybn9v.css","style"]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"slug","t":"d","k":"scrapmaxi","s":[]},"h":131168,"c":"$Q4"}]]
 2:[["children",{"s":"projects","h":262240,"c":"$Q3"}]]
 1:[["children",{"s":{"n":"locale","t":"d","k":"en","s":[]},"h":393328,"c":"$Q2"}]]
-0:{"b":"ME4AgIv3UWdnyJrouo0oW","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"T5dqr0LWnB-dmjn7Hyax8","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
