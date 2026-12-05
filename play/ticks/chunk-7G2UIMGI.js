@@ -1,0 +1,1 @@
+import{b as t}from"./chunk-7Q77NVCU.js";import"./chunk-2VMXMS7J.js";var n=[{path:"",redirectTo:t.CHANNELS.MANAGEMENT,pathMatch:"full"},{path:t.CHANNELS.MANAGEMENT,loadComponent:()=>import("./chunk-ZGG23VMC.js").then(o=>o.ChannelsManagementComponent)}];export{n as CHANNELS_ROUTES};
